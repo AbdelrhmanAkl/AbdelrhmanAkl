@@ -7,7 +7,7 @@
 <br/>
 
 <a href="https://github.com/AbdelrhmanAkl?tab=repositories">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=1000&color=D4AF37&center=true&vCenter=true&repeat=true&width=720&height=42&lines=Building+Multi-Agent+Systems+%26+Grounded+RAG;Deterministic+Guardrails+%C3%97+LLM+Synthesis;Python+%C2%B7+FastAPI+%C2%B7+LangGraph+%C2%B7+FAISS+%C2%B7+SQL;Teaching+AI+%26+ML+%40+eYouth+%C2%B7+23+Live+Systems" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=1000&color=D4AF37&center=true&vCenter=true&repeat=true&width=860&height=46&lines=Building+Multi-Agent+Systems+%26+Grounded+RAG;Deterministic+Guardrails+%C3%97+LLM+Synthesis;Python+%C2%B7+FastAPI+%C2%B7+LangGraph+%C2%B7+FAISS+%C2%B7+SQL;Teaching+AI+%26+ML+%40+eYouth+%C2%B7+23+Live+Systems" alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -19,8 +19,10 @@
   <img src="https://komarev.com/ghpvc/?username=AbdelrhmanAkl&color=D4AF37&labelColor=0B0F19&style=for-the-badge&label=VIEWS" alt="Profile Views"/>
 </p>
 
-<sub><b>B.Sc. Computer Science (AOU)</b> &nbsp;·&nbsp; AI &amp; ML Instructor @ eYouth &nbsp;·&nbsp; Agentic AI Intern @ Sprints &nbsp;·&nbsp; AI Engineer Intern @ ZAWOLF.AI</sub><br/>
-<sub><b>Top Performer</b> (Edrak × Tips Hindawi) &nbsp;·&nbsp; <b>High Achiever</b> (Elevvo NLP) &nbsp;·&nbsp; <b>1000/1000</b> Huawei HCIA-AI Mock Exam</sub>
+<p>
+  <b>B.Sc. Computer Science (AOU)</b> &nbsp;·&nbsp; AI &amp; ML Instructor @ eYouth &nbsp;·&nbsp; Agentic AI Intern @ Sprints &nbsp;·&nbsp; AI Engineer Intern @ ZAWOLF.AI<br/>
+  <b>Top Performer</b> (Edrak × Tips Hindawi) &nbsp;·&nbsp; <b>High Achiever</b> (Elevvo NLP) &nbsp;·&nbsp; <b>1000/1000</b> Huawei HCIA-AI Mock Exam
+</p>
 
 </div>
 
@@ -43,8 +45,8 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <p><b>01 · ORACLE-X</b> &nbsp; <code>MULTI-AGENT ENGINE</code></p>
-      <p><sub>Autonomous Decision Intelligence — 6-stage RCA, scenario simulation &amp; deterministic checks validated by LLMs.</sub></p>
+      <h4>01 · ORACLE-X &nbsp; <code>MULTI-AGENT ENGINE</code></h4>
+      <p>Autonomous Decision Intelligence — 6-stage RCA, scenario simulation &amp; deterministic checks validated by LLMs.</p>
       <p><code>Python</code> <code>FastAPI</code> <code>Groq</code> <code>Pandas</code> <code>NumPy</code> <code>SQLite</code> <code>pytest</code></p>
       <p>
         <a href="https://oracle-x.streamlit.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-D4AF37?style=flat-square&logo=streamlit&logoColor=0B0F19" alt="Live Demo"/></a>
@@ -52,8 +54,8 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <p><b>02 · AI CFO</b> &nbsp; <code>FINTECH AGENTS</code></p>
-      <p><sub>Multi-agent financial intelligence — automated analysis, anomaly &amp; risk detection, and forecasting over SQL.</sub></p>
+      <h4>02 · AI CFO &nbsp; <code>FINTECH AGENTS</code></h4>
+      <p>Multi-agent financial intelligence — automated analysis, anomaly &amp; risk detection, and forecasting over SQL.</p>
       <p><code>LangGraph</code> <code>SQL</code> <code>LLMs</code> <code>Streamlit</code></p>
       <p>
         <a href="https://ai-cfo-financial-intelligence.streamlit.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-D4AF37?style=flat-square&logo=streamlit&logoColor=0B0F19" alt="Live Demo"/></a>
@@ -63,16 +65,16 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <p><b>03 · SQLAgent-AI</b> &nbsp; <code>TEXT-TO-SQL</code></p>
-      <p><sub>Translates plain-language questions into executable SQL queries, structured results &amp; automated charts.</sub></p>
+      <h4>03 · SQLAgent-AI &nbsp; <code>TEXT-TO-SQL</code></h4>
+      <p>Translates plain-language questions into executable SQL queries, structured results &amp; automated charts.</p>
       <p><code>LangGraph</code> <code>Groq</code> <code>Gemini</code> <code>SQL</code></p>
       <p>
         <a href="https://github.com/AbdelrhmanAkl/SQLAgent-AI"><img src="https://img.shields.io/badge/SOURCE_CODE-131B26?style=flat-square&logo=github&logoColor=FFFFFF" alt="Source Code"/></a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <p><b>04 · RAG Talent Search</b> &nbsp; <code>HYBRID RAG</code></p>
-      <p><sub>Evidence-grounded candidate search using dense vector retrieval, hybrid ranking &amp; grounded summaries.</sub></p>
+      <h4>04 · RAG Talent Search &nbsp; <code>HYBRID RAG</code></h4>
+      <p>Evidence-grounded candidate search using dense vector retrieval, hybrid ranking &amp; grounded summaries.</p>
       <p><code>FAISS</code> <code>Sentence Transformers</code> <code>LLMs</code> <code>Python</code></p>
       <p>
         <a href="https://github.com/AbdelrhmanAkl/rag-talent-search-engine"><img src="https://img.shields.io/badge/SOURCE_CODE-131B26?style=flat-square&logo=github&logoColor=FFFFFF" alt="Source Code"/></a>
@@ -88,13 +90,13 @@
 <div align="center">
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AbdelrhmanAkl&show_icons=true&hide_border=true&bg_color=0d1117&title_color=d4af37&icon_color=d4af37&text_color=e2e8f0&ring_color=d4af37" alt="GitHub Stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AbdelrhmanAkl&show_icons=true&hide_border=true&bg_color=0d1117&title_color=d4af37&icon_color=d4af37&text_color=e2e8f0&ring_color=d4af37" alt="GitHub Stats"/>
   &nbsp;
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdelrhmanAkl&layout=compact&hide=jupyter%20notebook&hide_border=true&bg_color=0d1117&title_color=d4af37&text_color=e2e8f0" alt="Top Languages"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdelrhmanAkl&layout=compact&hide=jupyter%20notebook&hide_border=true&bg_color=0d1117&title_color=d4af37&text_color=e2e8f0" alt="Top Languages"/>
 </p>
 
 <p>
-  <img height="155" src="https://streak-stats.demolab.com/?user=AbdelrhmanAkl&hide_border=true&background=0D1117&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub Streak"/>
+  <img height="160" src="https://streak-stats.demolab.com/?user=AbdelrhmanAkl&hide_border=true&background=0D1117&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub Streak"/>
 </p>
 
 </div>
@@ -109,13 +111,16 @@
 
 <br/><br/>
 
-<sub><b>AGENTS, LLMs &amp; RETRIEVAL</b></sub><br/>
+<p><b>AGENTS, LLMs &amp; RETRIEVAL</b></p>
+
 ![LangGraph](https://img.shields.io/badge/LangGraph-0B0F19?style=flat-square&logo=langgraph&logoColor=D4AF37) ![LangChain](https://img.shields.io/badge/LangChain-0B0F19?style=flat-square&logo=langchain&logoColor=D4AF37) ![Gemini](https://img.shields.io/badge/Gemini-0B0F19?style=flat-square&logo=googlegemini&logoColor=D4AF37) ![Vertex AI](https://img.shields.io/badge/Vertex%20AI-0B0F19?style=flat-square) ![Groq](https://img.shields.io/badge/Groq-0B0F19?style=flat-square) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-0B0F19?style=flat-square&logo=huggingface&logoColor=D4AF37) ![FAISS](https://img.shields.io/badge/FAISS-0B0F19?style=flat-square) ![Sentence Transformers](https://img.shields.io/badge/Sentence%20Transformers-0B0F19?style=flat-square)
 
-<sub><b>NLP, VISION &amp; MODELING</b></sub><br/>
+<p><b>NLP, VISION &amp; MODELING</b></p>
+
 ![DistilBERT](https://img.shields.io/badge/DistilBERT-0B0F19?style=flat-square) ![BART](https://img.shields.io/badge/BART-0B0F19?style=flat-square) ![AraBERT](https://img.shields.io/badge/AraBERT-0B0F19?style=flat-square) ![spaCy](https://img.shields.io/badge/spaCy-0B0F19?style=flat-square&logo=spacy&logoColor=D4AF37) ![YOLO11n](https://img.shields.io/badge/YOLO11n-0B0F19?style=flat-square) ![Keras](https://img.shields.io/badge/Keras-0B0F19?style=flat-square) ![XGBoost](https://img.shields.io/badge/XGBoost-0B0F19?style=flat-square) ![LightGBM](https://img.shields.io/badge/LightGBM-0B0F19?style=flat-square) ![SHAP](https://img.shields.io/badge/SHAP-0B0F19?style=flat-square)
 
-<sub><b>BACKEND, DATA &amp; DELIVERY</b></sub><br/>
+<p><b>BACKEND, DATA &amp; DELIVERY</b></p>
+
 ![Streamlit](https://img.shields.io/badge/Streamlit-0B0F19?style=flat-square&logo=streamlit&logoColor=D4AF37) ![SQL](https://img.shields.io/badge/SQL-0B0F19?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-0B0F19?style=flat-square) ![NumPy](https://img.shields.io/badge/NumPy-0B0F19?style=flat-square) ![pytest](https://img.shields.io/badge/pytest-0B0F19?style=flat-square)
 
 </div>
@@ -135,7 +140,7 @@
 | **AI&nbsp;&amp;&nbsp;ML&nbsp;Tracks** | NTI&nbsp;/&nbsp;Huawei | May–Aug&nbsp;2026 | 120-hr ML + 80-hr Huawei AI (**100%** · **1000/1000** mock exam) |
 | **GenAI&nbsp;&amp;&nbsp;AI&nbsp;Agents** | ITI&nbsp;×&nbsp;Google | Apr–May&nbsp;2026 | *Build with AI: Masr Edition* — Gemini, Vertex AI &amp; AI Studio |
 
-<sub>Earlier: Data Science &amp; ML @ Arab Open University (2024) · 50-hr IAO-Accredited AI Program @ IMPACT – Zewail City (2023).</sub>
+Earlier: Data Science &amp; ML @ Arab Open University (2024) · 50-hr IAO-Accredited AI Program @ IMPACT – Zewail City (2023).
 
 ---
 
@@ -235,6 +240,6 @@
   <a href="mailto:abdoakl441@gmail.com"><img src="https://img.shields.io/badge/ABDOAKL441%40GMAIL.COM-0B0F19?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="Email"/></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:263850,55:111A2B,100:050811&height=120&section=footer&text=BUILD.%20GROUND.%20SHIP.&fontSize=18&fontColor=D4AF37&fontAlignY=68&animation=fadeIn" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:263850,55:111A2B,100:050811&height=120&section=footer&text=BUILD.%20GROUND.%20SHIP.&fontSize=22&fontColor=D4AF37&fontAlignY=68&animation=fadeIn" width="100%" alt=""/>
 
 </div>
