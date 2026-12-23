@@ -1,281 +1,224 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Abdelrahman%20Akl&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Agentic%20AI%20%C2%B7%20RAG%20%C2%B7%20NLP%20%C2%B7%20Computer%20Vision&descAlignY=60&descSize=18" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:16202c,100:243447&height=210&section=header&text=Abdelrahman%20Akl&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Agentic%20AI%20%C2%B7%20RAG%20%C2%B7%20NLP%20%C2%B7%20Computer%20Vision&descAlignY=62&descSize=17" width="100%" alt="Abdelrahman Akl — AI Engineer"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&lines=Engineering+intelligent+systems;From+AI+agents+to+automated+decisions;Retrieval+%C2%B7+Reasoning+%C2%B7+Automation;Building+AI+that+does+more+than+generate+text" alt="Typing SVG" />
-</a>
+<p>
+  <a href="https://www.linkedin.com/in/abdelrahmanakl/"><img src="https://img.shields.io/badge/LinkedIn-16202C?style=for-the-badge&logo=linkedin&logoColor=C9A227" alt="LinkedIn"/></a>
+  <a href="mailto:abdoakl441@gmail.com"><img src="https://img.shields.io/badge/Email-16202C?style=for-the-badge&logo=gmail&logoColor=C9A227" alt="Email"/></a>
+  <a href="https://github.com/AbdelrhmanAkl"><img src="https://img.shields.io/badge/GitHub-16202C?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/abdelrahmanakl/"><img src="https://img.shields.io/badge/Open%20to%20AI%20%2F%20ML%20Roles-C9A227?style=for-the-badge" alt="Open to AI / ML Engineer Roles"/></a>
+</p>
+
+<sub><b>Egypt</b> &nbsp;·&nbsp; B.Sc. Computer Science (AOU) &nbsp;·&nbsp; AI &amp; ML Instructor @ eYouth &nbsp;·&nbsp; Building end-to-end Agentic AI &amp; RAG systems</sub>
+
+</div>
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdelrahman%20Akl-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdelrahmanakl/)
-[![GitHub](https://img.shields.io/badge/GitHub-AbdelrhmanAkl-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbdelrhmanAkl)
-[![Open to work](https://img.shields.io/badge/Open%20to-AI%20%2F%20ML%20Engineer%20roles-22C55E?style=for-the-badge)](https://www.linkedin.com/in/abdelrahmanakl/)
-
-![Repos](https://img.shields.io/badge/Public%20Repos-19%2B-38BDF8?style=flat-square)
-![Focus](https://img.shields.io/badge/Focus-Agentic%20AI%20%7C%20RAG%20%7C%20NLP%20%7C%20CV-8B5CF6?style=flat-square)
-
-</div>
+| 23 | 14 | 100% | Top Performer & High Achiever |
+|:---:|:---:|:---:|:---:|
+| Public AI Projects | Live Deployed Demos | NTI/Huawei & ODC Scores | Edrak × Tips Hindawi · Elevvo NLP |
 
 ---
 
-## 👋 About Me
+## About Me
 
-I design and build practical AI applications that combine **intelligent reasoning, information retrieval, machine learning, and workflow automation** to solve real problems.
+I'm an **AI Engineer** based in Egypt specializing in **end-to-end AI systems**—moving from data pipelines and fine-tuned models to production APIs and deployed interfaces. My core focus is **Agentic AI and Retrieval-Augmented Generation (RAG)**: software that retrieves grounded knowledge, queries structured data, coordinates multi-agent workflows, and supports measurable decisions.
 
-My focus is on systems that do more than generate text — they **retrieve knowledge, query structured data, coordinate specialized agents, analyze information, and support better decisions.**
-
-```python
-abdelrahman = {
-    "role":      "AI Engineer",
-    "core":      ["Agentic AI", "RAG & Vector Search", "LLM Applications", "NLP", "Computer Vision"],
-    "building":  "ORACLE-X — autonomous decision intelligence engine",
-    "teaching":  "AI & Machine Learning Instructor @ eYouth",
-    "interning": ["ZAWOLF.AI (AI Engineer)", "Orange Digital Center Egypt (AI Agents & LLMs)"],
-    "education": "B.Sc. Computer Science — Arab Open University",
-    "looking_for": "AI Engineer / ML Engineer roles and applied-AI collaborations",
-}
-```
+- **Currently:** Agentic AI Intern @ **Sprints** · AI Engineer Intern @ **ZAWOLF.AI**
+- **Teaching:** AI & Machine Learning Instructor @ **eYouth** (Python for AI, Data Analysis, ML & DL)
+- **Recognition:** **Top Performer** (126-hr GenAI Internship, Edrak For AI × Tips Hindawi) · **High Achiever** (NLP Internship, Elevvo Pathways) · **1000/1000** Huawei HCIA-AI Mock Exam
 
 ---
 
-## 🧭 What I Build
+## Core Focus
 
-| | Domain | What it looks like in practice |
+| Agentic AI & Multi-Agent Systems | RAG & Natural Language Processing | Applied ML, Vision & Deployment |
 |---|---|---|
-| 🤖 | **Agentic AI** | Tool-using agents, multi-step reasoning, multi-agent orchestration with LangGraph |
-| ⚙️ | **AI Automation** | Workflows that connect LLM capabilities to real business processes |
-| 🔎 | **RAG & Knowledge Systems** | Document QA, semantic retrieval, FAISS vector search, hybrid ranking |
-| 📊 | **Decision Intelligence** | AI-assisted analysis of business data, risk detection, scenario simulation |
-| 📝 | **NLP** | Classification, NER, summarization, QA, topic modeling, Arabic NLP |
-| 👁️ | **Computer Vision** | Object detection, image classification, deployed vision apps |
-| 🧪 | **ML Engineering** | Feature engineering, training, evaluation, explainability, deployment |
+| Multi-agent orchestration with **LangGraph** & **LangChain**, tool-calling workflows, prompt engineering, and hybrid deterministic + LLM decision engines. | Evidence-grounded retrieval using **FAISS**, **Sentence Transformers**, & **multilingual-e5**, plus fine-tuned **DistilBERT**, **BART**, and **AraBERT** for English & Arabic NLP. | End-to-end modeling (**XGBoost**, **LightGBM**, **SHAP**, **YOLO11n**, CNNs) shipped via **FastAPI**, **Streamlit**, **SQL/SQLite**, and **Docker**. |
 
 ---
 
-## 🚀 Featured Projects
+## Flagship Projects
 
-### 🤖 A — Agentic AI & Decision Intelligence
+#### 1. [ORACLE-X](https://github.com/AbdelrhmanAkl/ORACLE-X) — Autonomous AI Decision Intelligence Engine
+Evidence-driven diagnosis, Root Cause Analysis (RCA), scenario simulation, and multi-agent analysis using a hybrid architecture that pairs deterministic decision-making with LLM-powered interpretation and validation. Built during the 126-hour Edrak For AI × Tips Hindawi internship *(Top Performer)*.
+> **Stack:** `Python` · `FastAPI` · `Streamlit` · `Groq` · `SQL` · `SQLite` &nbsp;|&nbsp; **[Live Demo](https://oracle-x.streamlit.app/)** · **[Source Code](https://github.com/AbdelrhmanAkl/ORACLE-X)**
 
-<table>
-<tr>
-<td width="50%" valign="top">
+#### 2. [AI CFO](https://github.com/AbdelrhmanAkl/AI-CFO-Financial-Intelligence) — Multi-Agent Financial Intelligence
+Multi-agent platform for automated financial analysis, risk detection, and forecasting over structured data.
+> **Stack:** `LangGraph` · `SQL` · `LLMs` · `Streamlit` &nbsp;|&nbsp; **[Live Demo](https://ai-cfo-financial-intelligence.streamlit.app/)** · **[Source Code](https://github.com/AbdelrhmanAkl/AI-CFO-Financial-Intelligence)**
 
-#### 🔮 [ORACLE-X](https://github.com/AbdelrhmanAkl/ORACLE-X)
-Autonomous AI decision-intelligence engine: evidence-driven diagnosis, root-cause analysis, scenario simulation, multi-agent analysis, deterministic decision-making, validation, and LLM interpretation.
+#### 3. [SQLAgent-AI](https://github.com/AbdelrhmanAkl/SQLAgent-AI) — Natural Language to SQL & Analytics
+Translates plain-language questions into executable SQL queries, delivering structured query outputs alongside automated charts.
+> **Stack:** `LangGraph` · `Groq` · `Gemini` · `SQL` &nbsp;|&nbsp; **[Source Code](https://github.com/AbdelrhmanAkl/SQLAgent-AI)**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Status](https://img.shields.io/badge/status-active-22C55E?style=flat-square)
+#### 4. [RAG Talent Search](https://github.com/AbdelrhmanAkl/rag-talent-search-engine) — Evidence-Grounded Candidate Retrieval
+Retrieval-Augmented Generation engine for resume search and talent matching using hybrid ranking and grounded evidence extraction.
+> **Stack:** `FAISS` · `Sentence Transformers` · `LLMs` · `Python` &nbsp;|&nbsp; **[Source Code](https://github.com/AbdelrhmanAkl/rag-talent-search-engine)**
 
-</td>
-<td width="50%" valign="top">
+---
 
-#### 🗄️ [SQLAgent-AI](https://github.com/AbdelrhmanAkl/SQLAgent-AI)
-Autonomous text-to-SQL analytics agent: ask questions in natural language, get queries, results, and interactive visualizations. Groq primary with Gemini fallback.
+## Project Archive
 
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+*Expand any category below to browse the remaining **19 projects** (including **12 live demos**).*
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<details>
+<summary><b>Agents, RAG &amp; Knowledge Systems</b> &nbsp;—&nbsp; 3 projects · 2 live</summary>
 
-#### 💼 [AI-CFO-Financial-Intelligence](https://github.com/AbdelrhmanAkl/AI-CFO-Financial-Intelligence)
-Multi-agent system for financial analysis, risk detection, forecasting, and decision intelligence.
+<br/>
 
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![LLMs](https://img.shields.io/badge/LLMs-8B5CF6?style=flat-square)
+| Project | Description | Demo |
+|---|---|---|
+| [KnowFlow-AI](https://github.com/AbdelrhmanAkl/KnowFlow-AI) | RAG assistant over PDFs and Google Sheets with conversational memory | [Live](https://knowflowai.streamlit.app/) |
+| [Arabic-FAQ-RAG](https://github.com/AbdelrhmanAkl/Arabic-FAQ-RAG) | Arabic FAQ retrieval with intent-aware reranking (`multilingual-e5` + `FAISS`) | [Live](https://arabic-faq-rag.streamlit.app/) |
+| [AI-Agent-Web-Chat](https://github.com/AbdelrhmanAkl/AI-Agent-Web-Chat) | Web chat interface for an AI agent (`FastAPI` + `Groq`) | — |
 
-</td>
-<td width="50%" valign="top">
+</details>
 
-#### 💬 [AI-Agent-Web-Chat](https://github.com/AbdelrhmanAkl/AI-Agent-Web-Chat)
-Web chat interface for an AI agent, served with FastAPI and powered by Groq.
+<details>
+<summary><b>Natural Language Processing</b> &nbsp;—&nbsp; 7 projects · 4 live</summary>
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+<br/>
 
-</td>
-</tr>
-</table>
+| Project | Description | Demo |
+|---|---|---|
+| [NewsNER-AI](https://github.com/AbdelrhmanAkl/News-NER-Entity-Recognition) | Named entity recognition with fine-tuned DistilBERT, benchmarked against spaCy and rule-based baselines | [Live](https://news-ner-entity-recognition.streamlit.app/) |
+| [NewsTopic-AI](https://github.com/AbdelrhmanAkl/NewsTopic-AI) | Topic discovery across 2,126 news articles using LDA and NMF | [Live](https://newstopic-ai.streamlit.app/) |
+| [Question Answering](https://github.com/AbdelrhmanAkl/Question-Answering-with-Transformers) | Extractive QA with DistilBERT fine-tuned on SQuAD v1.1 | [Live](https://question-answering-with-transformers.streamlit.app/) |
+| [TruthLens AI](https://github.com/AbdelrhmanAkl/AI-Powered-Misinformation-Detection-System) | Misinformation detection pipeline (`TF-IDF` + Linear SVM) | [Live](https://ai-powered-misinformation-detection-system.streamlit.app/) |
+| [SAMSum Summarization](https://github.com/AbdelrhmanAkl/SAMSum-BART-Dialogue-Summarization) | Dialogue summarization with fine-tuned BART | — |
+| [CNN/DailyMail Summarization](https://github.com/AbdelrhmanAkl/BART-CNN-DailyMail-Summarization) | News summarization with ROUGE evaluation | — |
+| [Arabic Sentiment Compass](https://github.com/AbdelrhmanAkl/arabic-sentiment-compass) | Arabic sentiment analysis powered by AraBERT | — |
 
-### 🔎 B — RAG, Retrieval & Knowledge Intelligence
+</details>
 
-<table>
-<tr>
-<td width="33%" valign="top">
+<details>
+<summary><b>Computer Vision &amp; Audio</b> &nbsp;—&nbsp; 3 projects · 2 live</summary>
 
-#### 🧑‍💼 [RAG Talent Search Engine](https://github.com/AbdelrhmanAkl/rag-talent-search-engine)
-Evidence-grounded semantic candidate retrieval with hybrid ranking and LLM-powered candidate evaluation (Groq + Gemini fallback).
+<br/>
 
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square)
-![Sentence Transformers](https://img.shields.io/badge/Sentence%20Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+| Project | Description | Demo |
+|---|---|---|
+| [SafeVision-AI](https://github.com/AbdelrhmanAkl/SafeVision-AI) | PPE and workplace safety detection using `YOLO11n` | [Live](https://safevision-ai.streamlit.app/) |
+| [MusicMind-AI](https://github.com/AbdelrhmanAkl/MusicMind-AI) | CNN music genre classifier achieving 82.43% test accuracy on GTZAN | [Live](https://musicmind-ai.streamlit.app/) |
+| [Lumpy Skin Disease](https://github.com/AbdelrhmanAkl/lumpy-skin-disease-ml) | Automated disease detection in cattle imagery | — |
 
-</td>
-<td width="33%" valign="top">
+</details>
 
-#### 📚 [KnowFlow-AI](https://github.com/AbdelrhmanAkl/KnowFlow-AI)
-Knowledge assistant with RAG, FAISS semantic search, Gemini, PDF and Google Sheets integration, and conversational memory.
+<details>
+<summary><b>Applied Machine Learning</b> &nbsp;—&nbsp; 6 projects · 4 live</summary>
 
-![RAG](https://img.shields.io/badge/RAG-8B5CF6?style=flat-square)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
+<br/>
 
-</td>
-<td width="33%" valign="top">
+| Project | Description | Demo |
+|---|---|---|
+| [LoanGuard AI](https://github.com/AbdelrhmanAkl/LoanGuard-AI) | Loan approval prediction using `XGBoost` | [Live](https://loanguard-ai-1.streamlit.app/) |
+| [MovieMind AI](https://github.com/AbdelrhmanAkl/MovieMind-AI) | Hybrid movie recommender built on MovieLens 100K | [Live](https://moviemind-ai-0.streamlit.app/) |
+| [ForestGuard AI](https://github.com/AbdelrhmanAkl/ForestGuard-AI) | Forest cover type classification with Random Forest | [Live](https://forestguard-ai.streamlit.app/) |
+| [Customer Segmentation](https://github.com/AbdelrhmanAkl/customer-segmentation) | Customer clustering and profiling with K-Means | [Live](https://customer-segmentation-ai1.streamlit.app/) |
+| [Telco Churn & Retention](https://github.com/AbdelrhmanAkl/Telco-Customer-Churn-Prediction-Retention-System) | Churn prediction with `LightGBM` and `SHAP` explainability | — |
+| [Bank Marketing](https://github.com/AbdelrhmanAkl/Bank-Marketing-Subscription-Prediction) | Term-deposit subscription propensity prediction | — |
 
-#### 🌍 [Arabic-FAQ-RAG](https://github.com/AbdelrhmanAkl/Arabic-FAQ-RAG)
-Arabic FAQ system with semantic retrieval, intent classification, and intent-aware reranking using FAISS and multilingual-e5.
+</details>
 
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square)
-![multilingual-e5](https://img.shields.io/badge/multilingual--e5-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![Arabic NLP](https://img.shields.io/badge/Arabic%20NLP-16A34A?style=flat-square)
+---
 
-</td>
-</tr>
-</table>
+## Experience & Applied Training
 
-### 📝 C — NLP & Language Intelligence
-
-| Project | What it does | Stack | Demo |
+| Role | Organization | Period | Highlights |
 |---|---|---|---|
-| [**NewsTopic-AI**](https://github.com/AbdelrhmanAkl/NewsTopic-AI) | Interactive dashboard discovering hidden topics in news with LDA and NMF | scikit-learn · Streamlit | [🔗 Live](https://newstopic-ai.streamlit.app/) |
-| [**News-NER-Entity-Recognition**](https://github.com/AbdelrhmanAkl/News-NER-Entity-Recognition) | NER for news comparing rule-based, spaCy, and fine-tuned DistilBERT | DistilBERT · spaCy · Transformers | [🔗 Live](https://news-ner-entity-recognition.streamlit.app/) |
-| [**Question-Answering-with-Transformers**](https://github.com/AbdelrhmanAkl/Question-Answering-with-Transformers) | Extractive QA, DistilBERT fine-tuned on SQuAD v1.1, sliding-window inference, EM/F1 evaluation | DistilBERT · Streamlit | — |
-| [**SAMSum-BART-Dialogue-Summarization**](https://github.com/AbdelrhmanAkl/SAMSum-BART-Dialogue-Summarization) | Abstractive dialogue summarization with fine-tuned BART Large CNN | BART · PyTorch · Streamlit | — |
-| [**BART-CNN-DailyMail-Summarization**](https://github.com/AbdelrhmanAkl/BART-CNN-DailyMail-Summarization) | Fine-tuned BART summarization with ROUGE evaluation and baseline comparison | BART · ROUGE · Streamlit | — |
-| [**arabic-sentiment-compass**](https://github.com/AbdelrhmanAkl/arabic-sentiment-compass) | Arabic sentiment analysis with Twitter-adapted AraBERT | AraBERT · Transformers | — |
-| [**Misinformation Detection**](https://github.com/AbdelrhmanAkl/AI-Powered-Misinformation-Detection-System) | NLP system for detecting misinformation patterns in English news | scikit-learn · NLP | — |
+| **Agentic AI Intern** | Sprints | Dec 2026 – Present | Remote · Agentic workflows & LLM systems |
+| **AI Engineer Intern** | ZAWOLF.AI | Sep 2026 – Present | On-site · Applied AI engineering |
+| **AI & ML Instructor** | eYouth | Apr 2026 – Present | Hybrid · Hands-on training, mentoring & assignment reviews in Python for AI, Data Analysis, ML & DL |
+| **Agentic AI Intern** | Orange Digital Center (D-HUB) | Aug – Oct 2026 | 30 hrs · **100% grade** · Multi-agent systems, LangChain, prompt engineering & deployment |
+| **GenAI & LLMs Engineer Intern** | Edrak For AI × Tips Hindawi | Aug – Oct 2026 | 126 hrs · **Top Performer** · Built & shipped **ORACLE-X** |
+| **NLP Engineer Intern** | Elevvo Pathways | Aug – Oct 2026 | **High Achiever** · Delivered & documented 8 NLP & Transformer projects |
+| **AI & ML Intern** | NTI / Huawei ICT Academy | May – Aug 2026 | 120-hr ML for Data Analysis + 80-hr Huawei AI Track (**100% score**, **1000/1000** mock exam) |
+| **GenAI & AI Agents Intern** | ITI × Google for Developers | Apr – May 2026 | *Build with AI: Masr Edition* · Built AI agents with Gemini, Vertex AI & Google AI Studio |
+| **Data Science & ML Program** | Arab Open University (AOU) | Aug – Nov 2024 | Python, EDA, data visualization, preprocessing & ML fundamentals |
+| **AI Engineer Intern** | IMPACT — Zewail City | Aug – Nov 2023 | 50 hrs · IAO-accredited AI, Python & ML training |
 
-### 👁️ D — Computer Vision
+---
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## Tech Stack
 
-#### 🦺 [SafeVision-AI](https://github.com/AbdelrhmanAkl/SafeVision-AI)
-Real-time PPE detection and workplace-safety analytics with YOLO11n and Streamlit.
+**Agents, LLMs & Retrieval**
 
-![YOLO](https://img.shields.io/badge/YOLO11-00FFFF?style=flat-square&logoColor=black)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-16202C?style=flat-square&logo=langchain&logoColor=C9A227) ![LangGraph](https://img.shields.io/badge/LangGraph-16202C?style=flat-square&logo=langgraph&logoColor=C9A227) ![Gemini](https://img.shields.io/badge/Gemini-16202C?style=flat-square&logo=googlegemini&logoColor=C9A227) ![Vertex AI](https://img.shields.io/badge/Vertex%20AI-16202C?style=flat-square) ![Google AI Studio](https://img.shields.io/badge/Google%20AI%20Studio-16202C?style=flat-square) ![Groq](https://img.shields.io/badge/Groq-16202C?style=flat-square) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-16202C?style=flat-square&logo=huggingface&logoColor=C9A227) ![FAISS](https://img.shields.io/badge/FAISS-16202C?style=flat-square) ![Sentence Transformers](https://img.shields.io/badge/Sentence%20Transformers-16202C?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-16202C?style=flat-square)
 
-[🔗 Live demo](https://safevision-ai.streamlit.app/)
+**ML, Deep Learning, NLP & Computer Vision**
 
-</td>
-<td width="50%" valign="top">
+![PyTorch](https://img.shields.io/badge/PyTorch-16202C?style=flat-square&logo=pytorch&logoColor=C9A227) ![TensorFlow](https://img.shields.io/badge/TensorFlow-16202C?style=flat-square&logo=tensorflow&logoColor=C9A227) ![Keras](https://img.shields.io/badge/Keras-16202C?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-16202C?style=flat-square&logo=scikitlearn&logoColor=C9A227) ![XGBoost](https://img.shields.io/badge/XGBoost-16202C?style=flat-square) ![LightGBM](https://img.shields.io/badge/LightGBM-16202C?style=flat-square) ![SHAP](https://img.shields.io/badge/SHAP-16202C?style=flat-square) ![DistilBERT](https://img.shields.io/badge/DistilBERT-16202C?style=flat-square) ![BART](https://img.shields.io/badge/BART-16202C?style=flat-square) ![AraBERT](https://img.shields.io/badge/AraBERT-16202C?style=flat-square) ![spaCy](https://img.shields.io/badge/spaCy-16202C?style=flat-square&logo=spacy&logoColor=C9A227) ![OpenCV](https://img.shields.io/badge/OpenCV-16202C?style=flat-square&logo=opencv&logoColor=C9A227) ![YOLO11n](https://img.shields.io/badge/YOLO11n-16202C?style=flat-square)
 
-#### 🐄 [lumpy-skin-disease-ml](https://github.com/AbdelrhmanAkl/lumpy-skin-disease-ml)
-Image-classification system for detecting Lumpy Skin Disease in cattle.
+**Backend, Data & Engineering**
 
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Image Classification](https://img.shields.io/badge/Image%20Classification-8B5CF6?style=flat-square)
+![Python](https://img.shields.io/badge/Python-16202C?style=flat-square&logo=python&logoColor=C9A227) ![FastAPI](https://img.shields.io/badge/FastAPI-16202C?style=flat-square&logo=fastapi&logoColor=C9A227) ![Streamlit](https://img.shields.io/badge/Streamlit-16202C?style=flat-square&logo=streamlit&logoColor=C9A227) ![SQL](https://img.shields.io/badge/SQL-16202C?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-16202C?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-16202C?style=flat-square&logo=docker&logoColor=C9A227) ![Git](https://img.shields.io/badge/Git-16202C?style=flat-square&logo=git&logoColor=C9A227) ![MLOps](https://img.shields.io/badge/MLOps-16202C?style=flat-square) ![Cloud Computing](https://img.shields.io/badge/Cloud%20Computing-16202C?style=flat-square)
 
-</td>
-</tr>
-</table>
+---
 
-### 🧪 E — Applied Machine Learning
+## Education & Certifications
 
-| Project | What it does | Highlights |
-|---|---|---|
-| [**Telco Customer Churn & Retention**](https://github.com/AbdelrhmanAkl/Telco-Customer-Churn-Prediction-Retention-System) | End-to-end churn prediction and retention system | LightGBM · threshold optimization · SHAP · Streamlit |
-| [**Bank Marketing Subscription Prediction**](https://github.com/AbdelrhmanAkl/Bank-Marketing-Subscription-Prediction) | Term-deposit subscription prediction | Feature engineering · tuning · threshold optimization |
+- **B.Sc. in Computer Science** — Arab Open University (AOU)
+- **HCIA-AI V4.0** *(1000/1000 Mock Exam)* & **HCCDA – Tech Essentials** — Huawei ICT Academy
+- **AI Track (80 hrs, 100%)** & **ML for Data Analysis (120 hrs)** — NTI / Huawei ICT Academy
+- **AI Agent Developer Training (30 hrs, 100%)** — Orange Digital Center Egypt
+- **Generative AI Engineer (126 hrs, Top Performer)** — Edrak For AI × Tips Hindawi
+- **NLP Engineer (8 projects, High Achiever)** — Elevvo Pathways
+- **Computer Vision Engineer** & **NLP Engineer** Learning Paths — MaharaTech (ITI)
+- **Build with AI: Masr Edition** — ITI × Google for Developers
+- **AI Literacy — AI Empower Yourself** — MCIT & Microsoft (via NTI)
+
+<details>
+<summary><b>View Full Verified Credentials &amp; IDs</b> &nbsp;—&nbsp; 27 certificates</summary>
+
+<br/>
+
+| Credential | Issuer | Issued | Credential ID |
+|---|---|---|---|
+| Natural Language Processing Engineer | Elevvo Pathways | Oct 2026 | `ELV-202610-15298A62` |
+| Generative AI Engineer (126 hrs) | Edrak For AI | Oct 2026 | — |
+| AI Agent Developer Training (30 hrs, 100%) | Orange Digital Center | Sep 2026 | — |
+| Computer Vision Engineer (6 courses, 42h 30m) | MaharaTech (ITI) | Sep 2026 | `4dY8M2UIrq` |
+| Overview of AI | Huawei | Sep 2026 | `ICT20260909098464` |
+| HCCDA – Tech Essentials Course | Huawei | Sep 2026 | `ICT20260903001031` |
+| HCIA-AI V4.0 Course | Huawei | Aug 2026 | `ICT20260824010275` |
+| Artificial Intelligence Track (80 hrs, 100%) | NTI / Huawei | Aug 2026 | — |
+| NLP Engineer Job Profile | MaharaTech (ITI) | Aug 2026 | `a99GDcRFha` |
+| Computer Vision Engineer Job Profile (58 hrs) | MaharaTech (ITI) | Aug 2026 | `fogkx2IR1y` |
+| Generative AI | MaharaTech (ITI) | Jul 2026 | `Fx2yCB7ezV` |
+| NLP Applications | MaharaTech (ITI) | Jul 2026 | `29uS7L9Up0` |
+| Deep Learning for Natural Language Processing | MaharaTech (ITI) | Jun 2026 | `pcCFvC8VEa` |
+| TensorFlow 2: Sequential APIs Mastery | MaharaTech (ITI) | Jun 2026 | `zwbf4ogAtX` |
+| Introduction to Deep Learning | MaharaTech (ITI) | Jun 2026 | `VeCMZLLBPG` |
+| Practical Machine Learning for Data Scientists | MaharaTech (ITI) | Jun 2026 | `1249wf7B4N` |
+| Deployment of Machine Learning Models | MaharaTech (ITI) | Jun 2026 | `VQIA3XFffP` |
+| AI Literacy — AI Empower Yourself | MCIT & Microsoft (NTI) | Jun 2026 | `2991` |
+| Build with AI — Masr Edition | ITI / Google for Developers | Jun 2026 | — |
+| Database Fundamentals | MaharaTech (ITI) | May 2026 | `XmkF2pMvU8` |
+| Reinforcement Learning | MaharaTech (ITI) | May 2026 | `gKF7A46dpH` |
+| Transformers in Computer Vision | MaharaTech (ITI) | May 2026 | `vEPDmh4u0G` |
+| Computer Vision Applications | MaharaTech (ITI) | May 2026 | `RrDFZNcl9t` |
+| Deep Learning for Computer Vision | MaharaTech (ITI) | May 2026 | `wDV8FCWRKy` |
+| Applied Deep Learning | MaharaTech (ITI) | May 2026 | `0fW07wgpa2` |
+| Fundamentals of Data Science & ML | Arab Open University (AOU) | Oct 2024 | — |
+| Artificial Intelligence (50 hrs, IAO-Accredited) | Zewail City (IMPACT) | Nov 2023 | `ZIN0028` |
+
+</details>
+
+---
 
 <div align="center">
 
-[**📂 Explore all repositories →**](https://github.com/AbdelrhmanAkl?tab=repositories)
+### Let's Build Something Useful
 
-</div>
+Open to **AI / ML Engineer** roles, applied research, and collaborations on **Agentic AI, RAG, and LLM systems**.
 
----
+<p>
+  <a href="https://www.linkedin.com/in/abdelrahmanakl/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-C9A227?style=flat-square&logo=linkedin&logoColor=0D1117" alt="LinkedIn"/></a>
+  <a href="mailto:abdoakl441@gmail.com"><img src="https://img.shields.io/badge/abdoakl441%40gmail.com-16202C?style=flat-square&logo=gmail&logoColor=C9A227" alt="Email"/></a>
+</p>
 
-## 🛠️ Tech Stack
-
-| | Area | Tools |
-|:-:|:--|:--|
-| 🤖 | **Agentic AI & LLMs** | ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white) ![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) |
-| 🔎 | **Retrieval & NLP** | ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge) ![Sentence Transformers](https://img.shields.io/badge/Sentence%20Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white) ![DistilBERT](https://img.shields.io/badge/DistilBERT-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![BART](https://img.shields.io/badge/BART-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![AraBERT](https://img.shields.io/badge/AraBERT-16A34A?style=for-the-badge) |
-| 👁️ | **Computer Vision** | ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=for-the-badge) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) |
-| 🧪 | **Machine Learning** | ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![LightGBM](https://img.shields.io/badge/LightGBM-2E7D32?style=for-the-badge) ![SHAP](https://img.shields.io/badge/SHAP-8B5CF6?style=for-the-badge) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge) |
-| ⚙️ | **Backend & Apps** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) |
-| 🧰 | **Tools** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white) ![Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white) |
-
----
-
-## 📈 Portfolio at a Glance
-
-<div align="center">
-
-![Projects](https://img.shields.io/badge/Shipped%20Projects-18-38BDF8?style=for-the-badge)
-![Live Demos](https://img.shields.io/badge/Live%20Demos-18-22C55E?style=for-the-badge)
-![Domains](https://img.shields.io/badge/AI%20Domains-20-8B5CF6?style=for-the-badge)
-![Arabic NLP](https://img.shields.io/badge/Arabic%20NLP-2%20Projects-F59E0B?style=for-the-badge)
-
-</div>
-
-```text
-Where my projects sit
-────────────────────────────────────────────
-NLP & Language Intelligence   ███████  7
-Agentic AI & Decision Systems ████     4
-RAG & Knowledge Systems       ███      3
-Computer Vision               ██       2
-Applied Machine Learning      ██       2
-────────────────────────────────────────────
-```
-
-<div align="center">
-
-[![Latest work](https://img.shields.io/badge/Latest-ORACLE--X%20%E2%80%94%20Autonomous%20Decision%20Intelligence-0EA5E9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbdelrhmanAkl/ORACLE-X)
-
-</div>
-
----
-
-## 💼 Experience
-
-| Role | Organization | Focus |
-|---|---|---|
-| **AI & Machine Learning Instructor** | eYouth | Teaching Python, data analysis, machine learning, and deep learning |
-| **AI Engineer Intern** | ZAWOLF.AI | Hands-on AI engineering with real systems and workflows |
-| **AI Agents & LLMs Intern** | Orange Digital Center Egypt | AI agents, LLMs, and agentic AI engineering |
-
----
-
-## 🎓 Education & Certifications
-
-- 🎓 **B.Sc. in Computer Science** — Arab Open University
-- 🏅 **HCIA-AI V4.0** — Huawei ICT Academy
-- 🏅 **HCCDA Tech Essentials** — Huawei ICT Academy
-- 🏅 **Machine Learning for Data Analysis** — National Telecommunication Institute (NTI)
-- 🏅 **Build with AI: Masr Edition** — Google for Developers & ITI
-
----
-
-## 🎯 What I'm Working Toward
-
-Building reliable, useful AI applications that connect language models, intelligent agents, retrieval systems, and automation with real-world business and technical problems. Open to **AI Engineer / ML Engineer** roles and collaborations on agentic systems, LLM apps, RAG, NLP, computer vision, and intelligent automation.
-
-<div align="center">
-
-### 🤝 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdelrahmanakl/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbdelrhmanAkl)
-
-*If you find my work useful, a ⭐ on any repo means a lot.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:243447,55:16202c,100:0d1117&height=105&section=footer" width="100%" alt=""/>
 
 </div>
