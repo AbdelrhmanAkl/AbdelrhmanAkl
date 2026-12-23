@@ -1,11 +1,15 @@
 <div align="center">
 
-<!-- ══════════ HERO WAVE HEADER ══════════ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07090F,55:111A2B,100:263850&height=230&section=header&text=ABDELRAHMAN%20AKL&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=AI%20ENGINEER%20%C2%B7%20AGENTIC%20SYSTEMS%20%C2%B7%20RAG%20%C2%B7%20NLP&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Abdelrahman Akl — AI Engineer"/>
+<!-- ══════════ CUSTOM ANIMATED HERO BANNER ══════════ -->
+<a href="https://github.com/AbdelrhmanAkl?tab=repositories">
+  <img src="./hero.svg" width="100%" alt="Abdelrahman Akl — AI Engineer"/>
+</a>
+
+<br/>
 
 <!-- ══════════ TERMINAL TYPING HOOK ══════════ -->
 <a href="https://github.com/AbdelrhmanAkl?tab=repositories">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=1000&color=D4AF37&center=true&vCenter=true&repeat=true&width=720&height=42&lines=I+don%27t+just+call+LLM+APIs.+I+architect+AI+systems.;Deterministic+guardrails+%C3%97+Multi-Agent+reasoning.;23+shipped+projects+%C2%B7+FastAPI+%C2%B7+LangGraph+%C2%B7+FAISS." alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=1000&color=D4AF37&center=true&vCenter=true&repeat=true&width=720&height=42&lines=Building+Multi-Agent+Systems+%26+Grounded+RAG;Deterministic+Guardrails+%C3%97+LLM+Synthesis;Python+%C2%B7+FastAPI+%C2%B7+LangGraph+%C2%B7+FAISS+%C2%B7+SQL;Teaching+AI+%26+ML+%40+eYouth+%C2%B7+23+Live+Systems" alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -16,44 +20,17 @@
   <a href="mailto:abdoakl441@gmail.com"><img src="https://img.shields.io/badge/Email-0B0F19?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="Email"/></a>
   <a href="https://github.com/AbdelrhmanAkl?tab=repositories"><img src="https://img.shields.io/badge/23%20Shipped%20AI%20Systems-D4AF37?style=for-the-badge&logo=github&logoColor=0B0F19" alt="Repositories"/></a>
   <img src="https://komarev.com/ghpvc/?username=AbdelrhmanAkl&color=D4AF37&labelColor=0B0F19&style=for-the-badge&label=VIEWS" alt="Profile Views"/>
-  <a href="https://www.linkedin.com/in/abdelrahmanakl/"><img src="https://img.shields.io/badge/OPEN%20TO%20AI%20%2F%20ML%20ROLES-131B26?style=for-the-badge&labelColor=0B0F19" alt="Open to Work"/></a>
 </p>
 
-<br/>
-
-<!-- ══════════ KPI COMMAND STRIP ══════════ -->
-<table>
-  <tr>
-    <td align="center" width="25%"><b>23</b><br/><sub>SHIPPED AI PROJECTS</sub></td>
-    <td align="center" width="25%"><b>6-Stage</b><br/><sub>MULTI-AGENT ENGINE</sub></td>
-    <td align="center" width="25%"><b>100%</b><br/><sub>NTI/HUAWEI &amp; ODC</sub></td>
-    <td align="center" width="25%"><b>TOP PERFORMER</b><br/><sub>EDRAK × TIPS HINDAWI</sub></td>
-  </tr>
-</table>
+<sub><b>B.Sc. Computer Science (AOU)</b> &nbsp;·&nbsp; AI &amp; ML Instructor @ eYouth &nbsp;·&nbsp; Agentic AI Intern @ Sprints &nbsp;·&nbsp; AI Engineer Intern @ ZAWOLF.AI</sub><br/>
+<sub><b>Top Performer</b> (Edrak × Tips Hindawi) &nbsp;·&nbsp; <b>High Achiever</b> (Elevvo NLP) &nbsp;·&nbsp; <b>1000/1000</b> Huawei HCIA-AI Mock Exam</sub>
 
 </div>
 
 <br/>
 
-<!-- ══════════ SYSTEM IDENTITY TERMINAL ══════════ -->
-```yaml
-$ whoami --verbose
-engineer:     Abdelrahman Akl
-base:         Egypt (Open to Global Remote / On-site)
-education:    B.Sc. Computer Science — Arab Open University
-current:
-  - AI & ML Instructor     @ eYouth
-  - Agentic AI Intern      @ Sprints
-  - AI Engineer Intern     @ ZAWOLF.AI
-recognitions:
-  - Top Performer          (126-hr GenAI Internship · Edrak For AI × Tips Hindawi)
-  - High Achiever          (NLP Engineering · Elevvo Pathways · 8 shipped apps)
-  - 1000 / 1000            (Huawei HCIA-AI Mock Exam)
-focus:        [Multi-Agent Systems, Grounded RAG, Applied NLP, Production APIs]
-```
-
 <!-- Gold Hairline Divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:D4AF37,100:0D1117&height=2" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050811,50:D4AF37,100:050811&height=2" width="100%" alt=""/>
 
 ### Engineering Manifesto
 
@@ -63,42 +40,7 @@ focus:        [Multi-Agent Systems, Grounded RAG, Applied NLP, Production APIs]
 >
 > **03 · Shipped, not notebook-bound.** Models leave Jupyter as typed FastAPI endpoints, persisted state, interactive UIs, and automated tests.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:D4AF37,100:0D1117&height=2" width="100%" alt=""/>
-
-### System Blueprint — ORACLE-X Architecture
-
-My flagship engine isolates deterministic checks from LLM synthesis across six sequential stages with a closed validation loop:
-
-```mermaid
-%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#111827', 'primaryTextColor': '#F8FAFC', 'primaryBorderColor': '#D4AF37', 'lineColor': '#D4AF37', 'secondaryColor': '#0B0F19', 'tertiaryColor': '#1E293B', 'clusterBkg': '#0B0F19', 'clusterBorder': '#334155', 'titleColor': '#D4AF37', 'edgeLabelBackground': '#0B0F19', 'fontFamily': 'ui-monospace, SFMono-Regular, Menlo, monospace'}}}%%
-flowchart LR
-    subgraph IN["DATA & SIGNALS"]
-        A["Operational Data / Logs"]
-    end
-
-    subgraph CORE["ORACLE-X · 6-STAGE ENGINE"]
-        direction TB
-        B["1. DETECT"] --> C["2. INVESTIGATE"]
-        C --> D["3. DEBATE"]
-        D --> E["4. SIMULATE"]
-        E --> F["5. DECIDE (Deterministic)"]
-        F --> G["6. VALIDATE & REMEMBER"]
-        G -. "Memory Feedback" .-> B
-    end
-
-    subgraph SERVE["PRODUCTION LAYER"]
-        H["SQLite Persistence"]
-        I["FastAPI REST API"]
-        J["Streamlit Interface"]
-    end
-
-    A --> B
-    G --> H
-    G --> I
-    I --> J
-```
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:D4AF37,100:0D1117&height=2" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050811,50:D4AF37,100:050811&height=2" width="100%" alt=""/>
 
 ### Flagship Command Deck
 
@@ -106,8 +48,8 @@ flowchart LR
   <tr>
     <td width="50%" valign="top">
       <p><b>01 · ORACLE-X</b> &nbsp; <code>MULTI-AGENT ENGINE</code></p>
-      <p><sub>Autonomous Decision Intelligence — RCA, scenario simulation &amp; deterministic checks validated by LLMs.</sub></p>
-      <p><code>Python</code> <code>FastAPI</code> <code>Groq</code> <code>Pandas</code> <code>SQLite</code> <code>pytest</code></p>
+      <p><sub>Autonomous Decision Intelligence — 6-stage RCA, scenario simulation &amp; deterministic checks validated by LLMs.</sub></p>
+      <p><code>Python</code> <code>FastAPI</code> <code>Groq</code> <code>Pandas</code> <code>NumPy</code> <code>SQLite</code> <code>pytest</code></p>
       <p>
         <a href="https://oracle-x.streamlit.app/"><img src="https://img.shields.io/badge/LIVE_DEMO-D4AF37?style=flat-square&logo=streamlit&logoColor=0B0F19" alt="Live Demo"/></a>
         <a href="https://github.com/AbdelrhmanAkl/ORACLE-X"><img src="https://img.shields.io/badge/SOURCE_CODE-131B26?style=flat-square&logo=github&logoColor=FFFFFF" alt="Source Code"/></a>
@@ -134,7 +76,7 @@ flowchart LR
     </td>
     <td width="50%" valign="top">
       <p><b>04 · RAG Talent Search</b> &nbsp; <code>HYBRID RAG</code></p>
-      <p><sub>Evidence-grounded candidate search using dense vector retrieval, hybrid ranking &amp; zero-fabrication summaries.</sub></p>
+      <p><sub>Evidence-grounded candidate search using dense vector retrieval, hybrid ranking &amp; grounded summaries.</sub></p>
       <p><code>FAISS</code> <code>Sentence Transformers</code> <code>LLMs</code> <code>Python</code></p>
       <p>
         <a href="https://github.com/AbdelrhmanAkl/rag-talent-search-engine"><img src="https://img.shields.io/badge/SOURCE_CODE-131B26?style=flat-square&logo=github&logoColor=FFFFFF" alt="Source Code"/></a>
@@ -143,7 +85,7 @@ flowchart LR
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:D4AF37,100:0D1117&height=2" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050811,50:D4AF37,100:050811&height=2" width="100%" alt=""/>
 
 ### Live Telemetry
 
@@ -155,7 +97,7 @@ flowchart LR
 <br/>
 
 <!-- Stats + Top Languages -->
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=AbdelrhmanAkl&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=d4af37&icon_color=d4af37&text_color=e2e8f0&ring_color=d4af37" alt="GitHub Stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=AbdelrhmanAkl&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=d4af37&icon_color=d4af37&text_color=e2e8f0&ring_color=d4af37" alt="GitHub Stats"/>
 &nbsp;
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdelrhmanAkl&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=d4af37&text_color=e2e8f0" alt="Top Languages"/>
 
@@ -174,7 +116,7 @@ flowchart LR
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:D4AF37,100:0D1117&height=2" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050811,50:D4AF37,100:050811&height=2" width="100%" alt=""/>
 
 ### Arsenal &amp; Stack
 
@@ -195,7 +137,7 @@ flowchart LR
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:D4AF37,100:0D1117&height=2" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050811,50:D4AF37,100:050811&height=2" width="100%" alt=""/>
 
 ### Track Record
 
@@ -311,6 +253,6 @@ flowchart LR
 </p>
 
 <!-- ══════════ MATCHING FOOTER WAVE ══════════ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:263850,55:111A2B,100:07090F&height=120&section=footer&text=BUILD.%20GROUND.%20SHIP.&fontSize=18&fontColor=D4AF37&fontAlignY=68&animation=fadeIn" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:263850,55:111A2B,100:050811&height=120&section=footer&text=BUILD.%20GROUND.%20SHIP.&fontSize=18&fontColor=D4AF37&fontAlignY=68&animation=fadeIn" width="100%" alt=""/>
 
 </div>
