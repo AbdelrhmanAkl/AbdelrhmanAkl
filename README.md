@@ -1,20 +1,17 @@
 <div align="center">
 
-<!-- ══════════ CUSTOM ANIMATED HERO BANNER ══════════ -->
 <a href="https://github.com/AbdelrhmanAkl?tab=repositories">
-  <img src="./hero.svg" width="100%" alt="Abdelrahman Akl — AI Engineer"/>
+  <img src="https://raw.githubusercontent.com/AbdelrhmanAkl/AbdelrhmanAkl/main/hero.svg" width="100%" alt="Abdelrahman Akl — AI Engineer"/>
 </a>
 
 <br/>
 
-<!-- ══════════ TERMINAL TYPING HOOK ══════════ -->
 <a href="https://github.com/AbdelrhmanAkl?tab=repositories">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=1000&color=D4AF37&center=true&vCenter=true&repeat=true&width=720&height=42&lines=Building+Multi-Agent+Systems+%26+Grounded+RAG;Deterministic+Guardrails+%C3%97+LLM+Synthesis;Python+%C2%B7+FastAPI+%C2%B7+LangGraph+%C2%B7+FAISS+%C2%B7+SQL;Teaching+AI+%26+ML+%40+eYouth+%C2%B7+23+Live+Systems" alt="Typing SVG"/>
 </a>
 
 <br/>
 
-<!-- ══════════ ACTION BAR ══════════ -->
 <p>
   <a href="https://www.linkedin.com/in/abdelrahmanakl/"><img src="https://img.shields.io/badge/LinkedIn-0B0F19?style=for-the-badge&logo=linkedin&logoColor=D4AF37" alt="LinkedIn"/></a>
   <a href="mailto:abdoakl441@gmail.com"><img src="https://img.shields.io/badge/Email-0B0F19?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="Email"/></a>
@@ -29,8 +26,7 @@
 
 <br/>
 
-<!-- Gold Hairline Divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050811,50:D4AF37,100:050811&height=2" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/AbdelrhmanAkl/AbdelrhmanAkl/main/divider.svg" width="100%" alt=""/>
 
 ### Engineering Manifesto
 
@@ -40,7 +36,7 @@
 >
 > **03 · Shipped, not notebook-bound.** Models leave Jupyter as typed FastAPI endpoints, persisted state, interactive UIs, and automated tests.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050811,50:D4AF37,100:050811&height=2" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/AbdelrhmanAkl/AbdelrhmanAkl/main/divider.svg" width="100%" alt=""/>
 
 ### Flagship Command Deck
 
@@ -85,38 +81,25 @@
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050811,50:D4AF37,100:050811&height=2" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/AbdelrhmanAkl/AbdelrhmanAkl/main/divider.svg" width="100%" alt=""/>
 
 ### Live Telemetry
 
 <div align="center">
 
-<!-- Gold Contribution Wave -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AbdelrhmanAkl&bg_color=0d1117&color=d4af37&line=d4af37&point=ffffff&area=true&area_color=1c2533&hide_border=true&custom_title=LIVE%20CONTRIBUTION%20WAVE" width="100%" alt="GitHub Activity Graph"/>
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AbdelrhmanAkl&show_icons=true&hide_border=true&bg_color=0d1117&title_color=d4af37&icon_color=d4af37&text_color=e2e8f0&ring_color=d4af37" alt="GitHub Stats"/>
+  &nbsp;
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdelrhmanAkl&layout=compact&hide=jupyter%20notebook&hide_border=true&bg_color=0d1117&title_color=d4af37&text_color=e2e8f0" alt="Top Languages"/>
+</p>
 
-<br/>
-
-<!-- Stats + Top Languages -->
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=AbdelrhmanAkl&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=d4af37&icon_color=d4af37&text_color=e2e8f0&ring_color=d4af37" alt="GitHub Stats"/>
-&nbsp;
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdelrhmanAkl&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=d4af37&text_color=e2e8f0" alt="Top Languages"/>
-
-<br/>
-
-<!-- Streak Card -->
-<img height="155" src="https://streak-stats.demolab.com/?user=AbdelrhmanAkl&hide_border=true&background=0D1117&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub Streak"/>
-
-<!-- Optional: Animated Gold Contribution Snake (uncomment after adding snake.yml workflow)
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AbdelrhmanAkl/AbdelrhmanAkl/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AbdelrhmanAkl/AbdelrhmanAkl/output/github-contribution-grid-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/AbdelrhmanAkl/AbdelrhmanAkl/output/github-contribution-grid-snake-dark.svg" />
-</picture>
--->
+<p>
+  <img height="155" src="https://streak-stats.demolab.com/?user=AbdelrhmanAkl&hide_border=true&background=0D1117&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub Streak"/>
+</p>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050811,50:D4AF37,100:050811&height=2" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/AbdelrhmanAkl/AbdelrhmanAkl/main/divider.svg" width="100%" alt=""/>
 
 ### Arsenal &amp; Stack
 
@@ -137,20 +120,20 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050811,50:D4AF37,100:050811&height=2" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/AbdelrhmanAkl/AbdelrhmanAkl/main/divider.svg" width="100%" alt=""/>
 
 ### Track Record
 
 | Role | Organization | Period | Impact |
 |---|---|---|---|
-| **AI & ML Instructor** | eYouth | Apr 2026 – Present | Mentoring cohorts & reviewing projects across Python, Data Analysis, ML & DL |
-| **Agentic AI Intern** | Sprints | Dec 2026 – Present | Remote · Agentic workflows & LLM systems |
-| **AI Engineer Intern** | ZAWOLF.AI | Sep 2026 – Present | On-site · Applied AI engineering |
-| **GenAI & LLMs Intern** | Edrak For AI × Tips Hindawi | Aug – Oct 2026 | 126 hrs · **Top Performer** · Built & shipped **ORACLE-X** |
-| **Agentic AI Intern** | Orange Digital Center (D-HUB) | Aug – Oct 2026 | 30 hrs · **100% grade** · Multi-agent systems & LangChain |
-| **NLP Engineer Intern** | Elevvo Pathways | Aug – Oct 2026 | **High Achiever** · Shipped 8 NLP & Transformer applications |
-| **AI & ML Tracks** | NTI / Huawei ICT Academy | May – Aug 2026 | 120-hr ML + 80-hr Huawei AI (**100%** · **1000/1000** mock exam) |
-| **GenAI & AI Agents** | ITI × Google for Developers | Apr – May 2026 | *Build with AI: Masr Edition* — Gemini, Vertex AI & Google AI Studio |
+| **AI&nbsp;&amp;&nbsp;ML&nbsp;Instructor** | eYouth | Apr&nbsp;2026–Present | Mentoring cohorts &amp; reviewing projects across Python, Data Analysis, ML &amp; DL |
+| **Agentic&nbsp;AI&nbsp;Intern** | Sprints | Dec&nbsp;2026–Present | Remote · Agentic workflows &amp; LLM systems |
+| **AI&nbsp;Engineer&nbsp;Intern** | ZAWOLF.AI | Sep&nbsp;2026–Present | On-site · Applied AI engineering |
+| **GenAI&nbsp;&amp;&nbsp;LLMs&nbsp;Intern** | Edrak&nbsp;×&nbsp;Tips&nbsp;Hindawi | Aug–Oct&nbsp;2026 | 126 hrs · **Top Performer** · Built &amp; shipped **ORACLE-X** |
+| **Agentic&nbsp;AI&nbsp;Intern** | ODC&nbsp;(D-HUB) | Aug–Oct&nbsp;2026 | 30 hrs · **100% grade** · Multi-agent systems &amp; LangChain |
+| **NLP&nbsp;Engineer&nbsp;Intern** | Elevvo&nbsp;Pathways | Aug–Oct&nbsp;2026 | **High Achiever** · Shipped 8 NLP &amp; Transformer applications |
+| **AI&nbsp;&amp;&nbsp;ML&nbsp;Tracks** | NTI&nbsp;/&nbsp;Huawei | May–Aug&nbsp;2026 | 120-hr ML + 80-hr Huawei AI (**100%** · **1000/1000** mock exam) |
+| **GenAI&nbsp;&amp;&nbsp;AI&nbsp;Agents** | ITI&nbsp;×&nbsp;Google | Apr–May&nbsp;2026 | *Build with AI: Masr Edition* — Gemini, Vertex AI &amp; AI Studio |
 
 <sub>Earlier: Data Science &amp; ML @ Arab Open University (2024) · 50-hr IAO-Accredited AI Program @ IMPACT – Zewail City (2023).</sub>
 
@@ -252,7 +235,6 @@
   <a href="mailto:abdoakl441@gmail.com"><img src="https://img.shields.io/badge/ABDOAKL441%40GMAIL.COM-0B0F19?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="Email"/></a>
 </p>
 
-<!-- ══════════ MATCHING FOOTER WAVE ══════════ -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:263850,55:111A2B,100:050811&height=120&section=footer&text=BUILD.%20GROUND.%20SHIP.&fontSize=18&fontColor=D4AF37&fontAlignY=68&animation=fadeIn" width="100%" alt=""/>
 
 </div>
