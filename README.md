@@ -85,23 +85,7 @@
 
 <img src="https://raw.githubusercontent.com/AbdelrhmanAkl/AbdelrhmanAkl/main/divider.svg" width="100%" alt=""/>
 
-### Live Telemetry
 
-<div align="center">
-
-<p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AbdelrhmanAkl&show_icons=true&hide_border=true&bg_color=0d1117&title_color=d4af37&icon_color=d4af37&text_color=e2e8f0&ring_color=d4af37" alt="GitHub Stats"/>
-  &nbsp;
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdelrhmanAkl&layout=compact&hide=jupyter%20notebook&hide_border=true&bg_color=0d1117&title_color=d4af37&text_color=e2e8f0" alt="Top Languages"/>
-</p>
-
-<p>
-  <img height="160" src="https://streak-stats.demolab.com/?user=AbdelrhmanAkl&hide_border=true&background=0D1117&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub Streak"/>
-</p>
-
-</div>
-
-<img src="https://raw.githubusercontent.com/AbdelrhmanAkl/AbdelrhmanAkl/main/divider.svg" width="100%" alt=""/>
 
 ### Arsenal &amp; Stack
 
